@@ -110,5 +110,3 @@ extra_css:
 
 extra:
   generator: false
-
-# Replace YOUR-USERNAME in site_url, repo_url, and repo_name after creating your GitHub account/repository.
