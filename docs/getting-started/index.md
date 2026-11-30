@@ -1,0 +1,20 @@
+# Start Here
+
+The game is about individual people making dangerous choices in a world shaped by rank, family, loyalty, fear and ambition. It puts personal drama first: relationships and decisions matter as much as physical capability.
+
+## A first session in four steps
+
+1. Read [At a Glance](at-a-glance.md) for the core procedures.
+2. Learn [The Core Roll](core-roll.md): one mechanic handles most uncertain actions.
+3. Make a character using [Character Creation](character-creation.md).
+4. Use the [One-Page Table Reference](../resources/quick-reference.md) during play.
+
+## What players control
+
+Each player controls one character. The character has a background, attributes, skills, one Edge, an inner life (Conviction, Desire, Fear and Secret), two Bonds and an obligation.
+
+## What the GM brings
+
+The GM frames situations, makes risks and consequences clear before rolls, plays people with motives and red lines, and updates the world when characters act. The rules support negotiation, retreat, practical expertise and personal consequences—not just combat.
+
+**Current edition:** v0.7 playtest draft. Earlier v0.4 core rules and v0.5/v0.6 supplements are superseded by the consolidated v0.7 handbook, while the earlier Riverlands opening adventure remains a separate companion packet.

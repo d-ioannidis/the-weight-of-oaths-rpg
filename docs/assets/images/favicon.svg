@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">The Weight of Oaths emblem</title>
+  <circle cx="48" cy="48" r="43" fill="#35171d" stroke="#c5a15e" stroke-width="3"/>
+  <circle cx="48" cy="48" r="35" fill="none" stroke="#8c6637" stroke-width="1.3"/>
+  <path d="M31 67 L48 24 L65 67 M37 51 H59" fill="none" stroke="#f2e4c7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 22 L44 31 L48 29 L52 31 Z" fill="#c5a15e"/>
+  <path d="M25 73 Q48 80 71 73" fill="none" stroke="#c5a15e" stroke-width="2"/>
+</svg>

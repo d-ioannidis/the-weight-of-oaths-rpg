@@ -1,0 +1,114 @@
+site_name: The Weight of Oaths
+site_description: Creator-maintained player and Game Master reference for an unofficial fan-made Westeros roleplaying game.
+site_author: The Weight of Oaths
+site_url: https://YOUR-USERNAME.github.io/the-weight-of-oaths/
+repo_url: https://github.com/YOUR-USERNAME/the-weight-of-oaths
+repo_name: YOUR-USERNAME/the-weight-of-oaths
+
+copyright: "The Weight of Oaths - unofficial fan-made playtest project"
+
+strict: true
+
+nav:
+  - Home: index.md
+  - Start Here:
+      - getting-started/index.md
+      - At a Glance: getting-started/at-a-glance.md
+      - The Core Roll: getting-started/core-roll.md
+      - Character Creation: getting-started/character-creation.md
+  - Rules:
+      - rules/index.md
+      - Attributes and Skills: rules/attributes-skills.md
+      - Backgrounds: rules/backgrounds.md
+      - Inner Life, Bonds and Nerve: rules/inner-life-bonds-nerve.md
+      - Starting Edges: rules/starting-edges.md
+      - Coin and Equipment: rules/coin-equipment.md
+      - Prices, Wages and Starting Coin: rules/prices-wages.md
+      - Social Conflict: rules/social-conflict.md
+      - Combat: rules/combat.md
+      - Wounds, Healing and Recovery: rules/wounds-healing.md
+      - Strain and Emotional Scars: rules/strain-scars.md
+      - Mounted Play: rules/mounted-play.md
+      - Growth and Character Change: rules/growth.md
+  - Setting:
+      - setting/index.md
+      - The Riverlands: setting/riverlands.md
+      - Locations: setting/locations.md
+      - Houses and Factions: setting/houses-factions.md
+  - Game Master:
+      - game-master/index.md
+      - Quick Opponents and Morale: game-master/opponents-morale.md
+      - Running a Riverlands Campaign: game-master/riverlands-campaign.md
+      - Balance Notes: game-master/balance-notes.md
+  - Play Resources:
+      - resources/index.md
+      - One-Page Table Reference: resources/quick-reference.md
+      - Character Sheet: resources/character-sheet.md
+      - Session Notes and Injury Record: resources/session-record.md
+      - Version Notes and Table Agreement: resources/version-notes.md
+  - Project:
+      - project/about.md
+      - Version History: project/version-history.md
+      - Credits and Fan-Made Notice: project/credits-and-notice.md
+      - Downloads: downloads/index.md
+
+theme:
+  name: material
+  language: en
+  logo: assets/images/mark.svg
+  favicon: assets/images/favicon.svg
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.path
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  generator: false
+
+# Replace YOUR-USERNAME in site_url, repo_url, and repo_name after creating your GitHub account/repository.
