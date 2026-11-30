@@ -1,27 +1,34 @@
-# The Weight of Oaths — website starter
+# The Weight of Oaths — website
 
 A creator-maintained, public player and Game Master reference site built with **MkDocs Material** and deployed to **GitHub Pages**.
 
 ## What's included
 
-- A parchment-and-burgundy visual theme with a responsive navigation structure.
+- A parchment-and-burgundy visual theme with responsive navigation.
 - Rules reference pages based on the supplied *Consolidated Playtest Handbook / Draft 0.7*.
 - Quick-reference, character-sheet, session-record, GM and project pages.
 - The v0.7 handbook PDF in `docs/downloads/`.
-- A GitHub Actions workflow that builds the site and publishes it to GitHub Pages whenever you push to `main`.
-- No public editing interface and no contributor/edit links in the published site.
+- A GitHub Actions workflow at `.github/workflows/deploy.yml` that builds and publishes the site on pushes to `main`.
+- No public editing interface on the published site.
 
-## Before publishing
+## Repository and publishing
 
-1. Create a **public** GitHub repository named `the-weight-of-oaths`.
-2. Upload the contents of this folder to the repository root (including the hidden `.github` folder).
-3. Edit `mkdocs.yml` and replace `YOUR-USERNAME` in `site_url`, `repo_url`, and `repo_name` with your GitHub username.
-4. Commit the changes to the `main` branch.
-5. In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-6. Open the **Actions** tab and check that **Build and deploy site** completes successfully.
-7. The Pages URL will be shown under **Settings → Pages** and in the completed deployment workflow.
+This project is already in the public repository:
 
-GitHub Pages is available for public repositories on GitHub Free. The published site is public. Repository write access remains under your control; do not add collaborators unless you intend to give them write permissions.
+- Repository: [d-ioannidis/the-weight-of-oaths-rpg](https://github.com/d-ioannidis/the-weight-of-oaths-rpg)
+- Default branch: `main`
+- Expected Pages URL: https://d-ioannidis.github.io/the-weight-of-oaths-rpg/
+
+The `mkdocs.yml` file is already configured for this repository and username. No `YOUR-USERNAME` replacement is needed.
+
+To publish:
+
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open the **Actions** tab and check the **Deploy documentation to GitHub Pages** workflow.
+4. Once the workflow completes successfully, open the Pages URL above. GitHub may also show the live URL under **Settings → Pages**.
+
+GitHub Pages is available for public repositories on GitHub Free. The published site is public. Repository write access remains under the owner's control; do not add collaborators unless you intend to give them write permissions.
 
 ## Preview locally (optional)
 
@@ -56,7 +63,7 @@ Edit the Markdown files under `docs/`. Keep rules text aligned with the latest a
 
 ## MkDocs Material lifecycle note
 
-This starter pins **Material for MkDocs 9.8.2** (the current release identified when this package was prepared). Its maintainers have announced end of life on **May 5, 2027**. The project is still usable for this launch, but plan a migration to its successor, **Zensical**, before upstream maintenance ends. See the [Material for MkDocs lifecycle notice](https://squidfunk.github.io/mkdocs-material/) and [Zensical](https://zensical.org/docs/).
+This starter pins **Material for MkDocs 9.8.2**. Its maintainers have announced end of life on **May 5, 2027**. The project is still usable for this launch, but plan a migration to its successor, **Zensical**, before upstream maintenance ends. See the [Material for MkDocs lifecycle notice](https://squidfunk.github.io/mkdocs-material/) and [Zensical](https://zensical.org/docs/).
 
 ## File layout
 
@@ -70,7 +77,8 @@ This starter pins **Material for MkDocs 9.8.2** (the current release identified 
 │   ├── getting-started/
 │   ├── project/
 │   ├── resources/
-│   └── rules/
+│   ├── rules/
+│   └── setting/
 ├── mkdocs.yml
 └── requirements.txt
 ```
