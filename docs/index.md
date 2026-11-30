@@ -17,7 +17,7 @@ This site is the creator-maintained reference for the current playtest rules. It
 
     Learn the core roll, five-step play loop and character creation process.
 
-    [:material-arrow-right: Start here](getting-started/index.md)
+    [→ Start here](getting-started/index.md)
 
 -   **Rules reference**
 
@@ -25,7 +25,7 @@ This site is the creator-maintained reference for the current playtest rules. It
 
     Browse attributes, backgrounds, social conflict, combat, healing and growth.
 
-    [:material-arrow-right: Browse the rules](rules/index.md)
+    [→ Browse the rules](rules/index.md)
 
 -   **Game Master resources**
 
@@ -33,7 +33,7 @@ This site is the creator-maintained reference for the current playtest rules. It
 
     Find quick opponents, morale guidance and advice for a Riverlands campaign.
 
-    [:material-arrow-right: GM resources](game-master/index.md)
+    [→ GM resources](game-master/index.md)
 
 -   **Setting and campaign**
 
@@ -41,7 +41,7 @@ This site is the creator-maintained reference for the current playtest rules. It
 
     Browse the Riverlands campaign frame and build location, house and faction references.
 
-    [:material-arrow-right: Setting reference](setting/index.md)
+    [→ Setting reference](setting/index.md)
 
 -   **Table resources**
 
@@ -49,7 +49,7 @@ This site is the creator-maintained reference for the current playtest rules. It
 
     Keep the one-page rules reference, character sheet and session record close at hand.
 
-    [:material-arrow-right: Player resources](resources/index.md)
+    [→ Player resources](resources/index.md)
 
 </div>
 
