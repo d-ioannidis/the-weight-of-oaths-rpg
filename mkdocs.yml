@@ -30,8 +30,12 @@ nav:
       - Strain and Emotional Scars: rules/strain-scars.md
       - Mounted Play: rules/mounted-play.md
       - Growth and Character Change: rules/growth.md
-  - Setting:
+  - World of ASOIAF:
       - setting/index.md
+      - A First Look: setting/world-primer.md
+      - Regions of Westeros: setting/regions-of-westeros.md
+      - People, Rank and Custom: setting/people-and-power.md
+      - Glossary: setting/glossary.md
       - The Riverlands: setting/riverlands.md
       - Locations: setting/locations.md
       - Houses and Factions: setting/houses-factions.md
@@ -46,6 +50,13 @@ nav:
       - Character Sheet: resources/character-sheet.md
       - Session Notes and Injury Record: resources/session-record.md
       - Version Notes and Table Agreement: resources/version-notes.md
+  - Playtesting:
+      - playtesting/index.md
+      - Character Build Comparison: playtesting/character-build-comparison.md
+      - Combat Encounter Record: playtesting/combat-encounter-record.md
+      - Healing and Injury Tracker: playtesting/healing-injury-tracker.md
+      - Social Conflict Scenarios: playtesting/social-conflict-scenarios.md
+      - Changelog: playtesting/changelog.md
   - Project:
       - project/about.md
       - Version History: project/version-history.md
