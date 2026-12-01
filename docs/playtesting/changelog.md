@@ -1,0 +1,55 @@
+# Playtest and Site Changelog
+
+This page records project changes in a way that distinguishes **site/documentation updates**, **playtest observations**, **proposed rules changes** and **approved rules changes**.
+
+The current rules version remains **v0.7** unless a later entry explicitly announces a new rules version.
+
+## 2026-12-02 — Setting primer and playtesting workshop
+
+**Type:** Site and documentation update.  
+**Rules impact:** None. v0.7 remains the current rules reference.
+
+Added:
+- A spoiler-light introduction to the world of A Song of Ice and Fire.
+- A guide to the major regions of Westeros.
+- An introduction to people, rank, household roles, faith and custom.
+- A short glossary for new players.
+- A playtesting hub with worksheets for character comparisons, combat encounters, healing and injury, and social conflict.
+- Six repeatable social-conflict scenarios set around Merecross.
+- This changelog to distinguish documentation work from rules changes.
+
+## How to record future changes
+
+Use this template for every new entry.
+
+### YYYY-MM-DD — Short title
+
+**Type:** Site update / Playtest observation / Proposed rules change / Approved rules change.  
+**Rules version:** v0.7 / v0.x.  
+**Areas affected:** List the pages or procedures.
+
+**What changed or was observed**
+- Describe the change in plain language.
+- Identify the specific rule or page.
+- Link to the test record or discussion where relevant.
+
+**Evidence**
+- Test IDs, number of sessions, number of players, simulations, or other supporting material.
+- Separate simulation results from observations at a real table.
+
+**Decision**
+- Keep / Revise / Retest / Approved.
+- State who made the decision and when.
+
+**Migration**
+- List every rules page, quick reference, character sheet and PDF that must be updated.
+- State whether an older document is superseded.
+
+## Change-control principles
+
+1. Do not change a rule merely because one die roll was unusual.
+2. Record the problem before proposing the fix.
+3. Change one major variable at a time when possible.
+4. Keep simulation findings separate from real-play feedback.
+5. Update the main rules page, quick reference and downloadable handbook together when a rule is approved.
+6. Never silently overwrite a previous rules version. Preserve the history and identify superseded material.
