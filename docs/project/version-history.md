@@ -1,6 +1,6 @@
 # Version History
 
-This is the initial website release, transcribing and organising the supplied consolidated playtest handbook. It does not introduce new mechanics beyond the source draft.
+This page records **rules releases**. Documentation and website additions that do not change the rules are recorded separately in the [Playtest and Site Changelog](../playtesting/changelog.md).
 
 | Rules version | Date | Status | Notes |
 |---|---|---|---|
@@ -19,4 +19,4 @@ This is the initial website release, transcribing and organising the supplied co
 
 The v0.7 handbook states that it replaces conflicting core rules in v0.4 and the v0.5/v0.6 supplements. The earlier Riverlands opening adventure remains a separate companion packet.
 
-Future revisions should add a dated entry here and describe what changed, rather than silently overwriting the version history.
+No new rules version is declared by the December 2026 setting-primer and playtesting documentation update.
