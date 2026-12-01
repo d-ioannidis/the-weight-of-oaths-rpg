@@ -7,7 +7,7 @@
 
 Welcome to **The Weight of Oaths**, an unofficial fan-made tabletop roleplaying game inspired by the world of *A Song of Ice and Fire*.
 
-This site is the creator-maintained reference for the current playtest rules. It is intended for players and Game Masters: a place to look up procedures, character options, equipment, campaign guidance and the current version status.
+This site is the creator-maintained reference for the current playtest rules. It is intended for players and Game Masters: a place to learn the setting, look up procedures, create characters, prepare sessions and record playtest results.
 
 <div class="grid cards home-grid" markdown>
 
@@ -18,6 +18,14 @@ This site is the creator-maintained reference for the current playtest rules. It
     Learn the core roll, five-step play loop and character creation process.
 
     [→ Start here](getting-started/index.md)
+
+-   **New to ASOIAF?**
+
+    ---
+
+    Get a spoiler-light introduction to Westeros, its regions, people, faiths and terminology.
+
+    [→ Explore the setting](setting/world-primer.md)
 
 -   **Rules reference**
 
@@ -39,9 +47,17 @@ This site is the creator-maintained reference for the current playtest rules. It
 
     ---
 
-    Browse the Riverlands campaign frame and build location, house and faction references.
+    Explore the Riverlands campaign frame, locations, houses and factions.
 
     [→ Setting reference](setting/index.md)
+
+-   **Playtesting workshop**
+
+    ---
+
+    Compare builds, record encounters, track injuries and test social scenes.
+
+    [→ Open playtesting tools](playtesting/index.md)
 
 -   **Table resources**
 
