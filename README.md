@@ -6,6 +6,9 @@ A creator-maintained, public player and Game Master reference site built with **
 
 - A parchment-and-burgundy visual theme with responsive navigation.
 - Rules reference pages based on the supplied *Consolidated Playtest Handbook / Draft 0.7*.
+- A spoiler-light ASOIAF world primer, regional guide, people-and-custom guide and glossary.
+- A Riverlands campaign frame and creator-maintained location and house references.
+- A dedicated Playtesting Workshop: character build comparison, combat encounter records, healing and injury tracking, social-conflict scenarios and a changelog.
 - Quick-reference, character-sheet, session-record, GM and project pages.
 - The v0.7 handbook PDF in `docs/downloads/`.
 - A GitHub Actions workflow at `.github/workflows/deploy.yml` that builds and publishes the site on pushes to `main`.
@@ -13,13 +16,13 @@ A creator-maintained, public player and Game Master reference site built with **
 
 ## Repository and publishing
 
-This project is already in the public repository:
+This project is in the public repository:
 
 - Repository: [d-ioannidis/the-weight-of-oaths-rpg](https://github.com/d-ioannidis/the-weight-of-oaths-rpg)
 - Default branch: `main`
 - Expected Pages URL: https://d-ioannidis.github.io/the-weight-of-oaths-rpg/
 
-The `mkdocs.yml` file is already configured for this repository and username. No `YOUR-USERNAME` replacement is needed.
+The `mkdocs.yml` file is configured for this repository and username.
 
 To publish:
 
@@ -52,14 +55,15 @@ The generated static website is written to `site/` (which is intentionally not c
 
 ## Editing the reference
 
-Edit the Markdown files under `docs/`. Keep rules text aligned with the latest approved handbook. Update `project/version-history.md` and `resources/version-notes.md` when you release a new rules version. A push to `main` starts a new deployment automatically.
+Edit the Markdown files under `docs/`. Keep rules text aligned with the latest approved handbook. Update `project/version-history.md` and `resources/version-notes.md` when you release a new rules version. Documentation-only additions belong in `playtesting/changelog.md`. A push to `main` starts a new deployment automatically.
 
 ## Important project and licensing notes
 
 - This is an **unofficial fan-made** project set in the world of *A Song of Ice and Fire*. It is not affiliated with or endorsed by George R. R. Martin, HBO, or any rights holder.
 - The handbook identifies version 0.7 as a playtest draft, not a fully balanced final system. The site preserves that status.
 - No `LICENSE` file is included. Decide how you want to license your original text and game materials before inviting reuse. A public GitHub repository is visible and can be forked; keeping repository write access restricted does not prevent people from reading or copying publicly visible material. A licence cannot grant rights to third-party setting material you do not own.
-- Check whether any third-party setting descriptions, art, logos, screenshots, maps or quotations are appropriate to publish before adding them. This starter uses original CSS and a simple original emblem, not franchise artwork.
+- Check whether any third-party setting descriptions, art, logos, screenshots, maps or quotations are appropriate to publish before adding them. The site uses original text and a simple original emblem, not franchise artwork.
+- ASOIAF setting material is presented as short, original orientation with external references. Fan-maintained lore wikis may contain spoilers; the primer warns players to agree their spoiler boundary before browsing.
 
 ## MkDocs Material lifecycle note
 
@@ -75,6 +79,7 @@ This starter pins **Material for MkDocs 9.8.2**. Its maintainers have announced 
 │   ├── downloads/
 │   ├── game-master/
 │   ├── getting-started/
+│   ├── playtesting/
 │   ├── project/
 │   ├── resources/
 │   ├── rules/
