@@ -10,7 +10,7 @@ Read [A First Look at the World of A Song of Ice and Fire](../setting/world-prim
 
 1. Read [At a Glance](at-a-glance.md) for the core procedures.
 2. Learn [The Core Roll](core-roll.md): one mechanic handles most uncertain actions.
-3. Make a character using [Character Creation](character-creation.md).
+3. Make a character using [Character Creation](character-creation.md), and record the result on the [Expanded Character Sheet](../resources/character-sheet.md).
 4. Use the [One-Page Table Reference](../resources/quick-reference.md) during play.
 
 ## What players control
