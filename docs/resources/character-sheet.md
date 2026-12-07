@@ -1,6 +1,12 @@
 # Expanded Character Sheet — v0.7
 
-Use one copy per player character. This expanded sheet is organised into four sections so a group can print the whole sheet or keep the relevant pages together. The fields below reflect the current v0.7 reference; they do not introduce new character statistics or rules.
+**Download the printable character sheet:** [The Weight of Oaths — Character Sheet v0.7 (PDF)](../downloads/the-weight-of-oaths-character-sheet-v07.pdf){ .md-button .md-button--primary }
+
+**PDF:** 6 A4 pages · Print-ready · Includes a dedicated social-conflict record.
+
+Use one copy per player character. This Markdown reference is organised into four sections; the downloadable PDF is a print-ready layout with separate pages for identity and build, defence and weapons, wounds and healing, inner life and social play, coin/equipment/mount/Growth, and social-conflict/session records. The fields reflect the current v0.7 reference; they do not introduce new character statistics or rules.
+
+**Starting equipment:** See [Starting Equipment by Background](../rules/starting-equipment.md) for suggested loadouts for all 13 backgrounds. The suggestions do not add free wealth; record each item as owned, issued, borrowed or purchased.
 
 **Rules reference:** [Character Creation](../getting-started/character-creation.md) · [Attributes and Skills](../rules/attributes-skills.md) · [Combat](../rules/combat.md) · [Wounds and Healing](../rules/wounds-healing.md) · [Social Conflict](../rules/social-conflict.md) · [Mounted Play](../rules/mounted-play.md)
 
