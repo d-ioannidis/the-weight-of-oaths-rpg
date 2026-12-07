@@ -2,6 +2,8 @@
 
 Choose one background. Each grants one skill at +1, one narrow benefit and one complication. Backgrounds establish social context, not a class or mandatory personality.
 
+**Starting equipment:** Use the [Starting Equipment by Background](starting-equipment.md) guide for suggested personal kits and weapon options. These are recommendations, not free extra wealth; the listed starting purse and equipment prices still apply.
+
 ## High status and court
 
 | Background | Skill +1 | Benefit | Complication |
