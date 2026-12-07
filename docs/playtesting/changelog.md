@@ -4,6 +4,19 @@ This page records project changes in a way that distinguishes **site/documentati
 
 The current rules version remains **v0.7** unless a later entry explicitly announces a new rules version.
 
+## 2026-12-08 — Expanded character sheet
+
+**Type:** Site and documentation update.  
+**Rules impact:** None. v0.7 remains the current rules reference.
+
+Expanded the player character sheet into four sections:
+- Identity, background benefit and complication, attributes, all 17 skills, Edge and starting state.
+- All four Guard methods, shield and Soak, weapon profiles, attack and damage reminders, conditions, Wounds and healing record.
+- Conviction, Desire, Fear, Secret, two Bonds, Nerve, Strain and Scar, NPC relationship notes and an active social-conflict tracker.
+- Currency, debts, equipment, mount profiles and Mounted Guard, Growth and campaign continuity.
+
+Updated the Play Resources index and Getting Started page to point to the expanded sheet. No rules values or procedures were changed; the sheet mirrors the current v0.7 reference.
+
 ## 2026-12-02 — Setting primer and playtesting workshop
 
 **Type:** Site and documentation update.  
