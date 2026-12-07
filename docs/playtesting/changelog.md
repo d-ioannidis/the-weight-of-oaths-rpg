@@ -4,12 +4,25 @@ This page records project changes in a way that distinguishes **site/documentati
 
 The current rules version remains **v0.7** unless a later entry explicitly announces a new rules version.
 
+## 2026-12-08 — Printable character sheet and background equipment guide
+
+**Type:** Site, document and resource update.  
+**Rules impact:** None. v0.7 remains the current rules reference.
+
+Added:
+- A six-page, print-ready A4 character sheet PDF, linked from Play Resources and Downloads.
+- A starting-equipment guide with suggested loadouts for all 13 backgrounds.
+- Clear ownership labels for gear that is owned, issued, borrowed or purchased.
+- A reminder that suggested kits do not add free starting wealth and that listed purchases are deducted from the existing starting purse.
+
+The PDF reflects the current v0.7 character fields and procedures. No rules values, starting purses or background benefits were changed.
+
 ## 2026-12-08 — Expanded character sheet
 
 **Type:** Site and documentation update.  
 **Rules impact:** None. v0.7 remains the current rules reference.
 
-Expanded the player character sheet into four sections:
+Expanded the player character sheet into a comprehensive record:
 - Identity, background benefit and complication, attributes, all 17 skills, Edge and starting state.
 - All four Guard methods, shield and Soak, weapon profiles, attack and damage reminders, conditions, Wounds and healing record.
 - Conviction, Desire, Fear, Secret, two Bonds, Nerve, Strain and Scar, NPC relationship notes and an active social-conflict tracker.
