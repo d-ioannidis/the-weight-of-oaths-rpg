@@ -1,5 +1,15 @@
 # Playtest and Site Changelog
 
+## 2026-12-08 — Merecross Session One webpage
+
+**Type:** Site and campaign-preparation update.  
+**Rules impact:** None. v0.7 remains the current rules reference.
+
+Added a Game Master webpage for a first session in Merecross, using the existing Bent Coin inn and the local NPCs and situations already established in the Merecross social-conflict scenario pack. It includes a read-aloud opening, flexible character hooks, a scene sequence, clues, possible explanations for the missing grain and possible consequences. The page is original campaign material; it is not a transcription of the separate companion PDF referenced by the v0.7 handbook, which was not included with the consolidated source.
+
+No rules values or procedures were changed.
+
+
 This page records project changes in a way that distinguishes **site/documentation updates**, **playtest observations**, **proposed rules changes** and **approved rules changes**.
 
 The current rules version remains **v0.7** unless a later entry explicitly announces a new rules version.
