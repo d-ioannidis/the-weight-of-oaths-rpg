@@ -1,5 +1,15 @@
 # Playtest and Site Changelog
 
+## 2026-12-08 — Set Merecross Session One during the War of the Five Kings
+
+**Type:** Site and campaign-preparation update.  
+**Rules impact:** None. v0.7 remains the current rules reference.
+
+Established the recommended campaign opening in 299 AC, during active campaigning in the Riverlands. Revised the Merecross first-session guide so that the missing grain, requisition, curfew, ferry restrictions, refugees, patrols and deserter are tied to the war's local consequences. Added wartime character hooks, a temporary military supply cache, alternative explanations for the missing grain, and guidance for keeping the conflict human-scale rather than forcing a battle. Updated the Riverlands setting and GM campaign pages to establish the era. Merecross and the adventure remain original campaign material.
+
+No rules values, starting purses or procedures were changed.
+
+
 ## 2026-12-08 — Merecross Session One webpage
 
 **Type:** Site and campaign-preparation update.  
