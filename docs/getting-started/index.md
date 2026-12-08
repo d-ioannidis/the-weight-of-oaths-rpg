@@ -13,6 +13,8 @@ Read [A First Look at the World of A Song of Ice and Fire](../setting/world-prim
 3. Make a character using [Character Creation](character-creation.md), and record the result on the [Expanded Character Sheet](../resources/character-sheet.md).
 4. Use the [One-Page Table Reference](../resources/quick-reference.md) during play.
 
+For a Riverlands campaign beginning in Merecross, the GM can use [Session One: The Bent Coin](../game-master/merecross-session-one.md), which includes a player-facing opening, character hooks and a flexible first-session outline.
+
 ## What players control
 
 Each player controls one character. The character has a background, attributes, skills, one Edge, an inner life (Conviction, Desire, Fear and Secret), two Bonds and an obligation.
