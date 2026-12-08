@@ -2,7 +2,7 @@
 
 The setting should press on the characters without swallowing their personal stories.
 
-The Riverlands are an effective starting region because roads, rivers, villages, noble estates and military movements bring people into contact. In wartime, the same bridge can be a trade route, a tax point, a military objective and the only way home.
+The Riverlands are an effective starting region because roads, rivers, villages, noble estates and military movements bring people into contact. During the War of the Five Kings, this exposure becomes immediate: rival hosts, raiders and local forces compete for grain, carts, boats, horses, shelter and information. The same bridge can be a trade route, a tax point, a military objective and the only way home. The region has already suffered raids and major fighting; small communities feel the conflict through missing harvests, requisitions, refugees and uncertain protection, not only through battles.
 
 ## A useful local campaign structure
 
@@ -24,6 +24,12 @@ For each important NPC, note:
 - **Red line:** what they will not do without a major change.
 
 This is enough to run most social scenes.
+
+## The Merecross campaign start
+
+The recommended opening is set in **299 AC**, while the War of the Five Kings is active and the Riverlands remain contested. Start with the [Merecross Session One guide](merecross-session-one.md): a grain delivery has gone missing, a witness is afraid to speak, and a questionable requisition may be behind the shortage. Let the characters choose whether to protect the village, obey an order, expose a false seal or bargain for the supplies.
+
+A war campaign does not need a battle in every session. Show the pressure through a patrol on the road, a family looking for shelter, a storehouse with less grain than its ledger claims, or a ferryman who refuses to risk his last boat. Give every faction human motives and limits; a hungry soldier, a frightened villager and a cautious household officer can all be acting rationally from different positions.
 
 ## Keep the camera close
 
