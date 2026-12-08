@@ -12,9 +12,15 @@ The v0.7 handbook recommends the Riverlands as an effective starting region beca
 | Regional pressure | Patrols, rumours, displaced families, rival banners and changing loyalties. |
 | Consequences | Debt, suspicion, reputation, injury, obligations, lost trust or earned protection. |
 
+## The War of the Five Kings
+
+The recommended starting era for this campaign is **299 AC**, during the War of the Five Kings (298-300 AC). The Riverlands are exposed to armies because of their central position, numerous roads and rivers, and lack of strong natural boundaries. The opening campaign should feel the war through its local effects: raids, disputed requisitions, troop movements, displaced households, deserters, missing supplies and uncertainty about whose orders can be trusted. The larger conflict should press on the characters without replacing their personal stories.
+
+The name "War of the Five Kings" refers to five rival claims made during the conflict; the claimants do not all rule at the same time. The GM can keep the exact month flexible and decide later whether to align the campaign with a particular battle or change of allegiance. See [The War of the Five Kings](https://awoiaf.westeros.org/index.php/War_of_the_Five_Kings) for a spoiler-heavy timeline and faction overview.
+
 ## Merecross
 
-Merecross is named in the handbook as the local basis for campaign prices and wages. For this campaign, it is developed as a small road-and-ferry settlement with a mill, village gate, shrine, abandoned watchtower and the Bent Coin inn. These are original campaign details, not established ASOIAF canon. The first-session page, [The Bent Coin at Merecross](../game-master/merecross-session-one.md), introduces the settlement through a missing-grain dispute and gives the GM several ways to bring the party together.
+Merecross is named in the handbook as the local basis for campaign prices and wages. For this campaign, it is developed as a small road-and-ferry settlement with a mill, village gate, shrine, abandoned watchtower and the Bent Coin inn. These are original campaign details, not established ASOIAF canon. During the recommended wartime start, its grain stores, ferry, carts and able-bodied workers are all vulnerable to requisition or theft. The first-session page, [The Bent Coin at Merecross](../game-master/merecross-session-one.md), uses a missing-grain dispute to introduce those pressures and gives the GM several ways to bring the party together.
 
 ## The Bent Coin
 
