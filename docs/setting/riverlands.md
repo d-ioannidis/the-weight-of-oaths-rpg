@@ -14,7 +14,7 @@ The v0.7 handbook recommends the Riverlands as an effective starting region beca
 
 ## Merecross
 
-Merecross is named in the handbook as the local basis for the campaign prices and wages. The v0.7 document does not provide a full gazetteer entry for the settlement. Add the campaign's approved details here as they are established in play.
+Merecross is named in the handbook as the local basis for campaign prices and wages. For this campaign, it is developed as a small road-and-ferry settlement with a mill, village gate, shrine, abandoned watchtower and the Bent Coin inn. These are original campaign details, not established ASOIAF canon. The first-session page, [The Bent Coin at Merecross](../game-master/merecross-session-one.md), introduces the settlement through a missing-grain dispute and gives the GM several ways to bring the party together.
 
 ## The Bent Coin
 
